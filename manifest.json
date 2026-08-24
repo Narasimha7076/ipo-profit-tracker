@@ -1,0 +1,13 @@
+{
+  "name": "My IPO Profit Tracker",
+  "short_name": "IPO Tracker",
+  "description": "Live open and upcoming IPOs with GMP-based estimated profit.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f1420",
+  "theme_color": "#0f1420",
+  "orientation": "portrait-primary",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
